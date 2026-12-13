@@ -1,14 +1,16 @@
 <!DOCTYPE.HTML>
 <html>
     <head>
+        <link rel="stylesheet" href="file.css">
         <style>
             body{
-                background-color: #FCE1DF;
+                background-color: #FFF0E8;
                 min-height: 350vh;
             }
             header {
-            background-color:    #FFF0E8;
-            padding: 5px;
+            background-color:#FCE1DF;
+            border-radius: 50px;
+           margin: 20px;
             display: flex;
             justify-content: space-around;
             align-items: center;
@@ -22,6 +24,20 @@
         header a:hover {
             background-color: #B76E79;
             border-radius: 10px;
+            color:#FCE1DF;
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 20px;
+            padding: 15px;
+        }
+
+        .features p {
+             white-space: nowrap;
+            margin: 0;
+            font-size:large;
         }
         </style>
     </head>                            
@@ -29,22 +45,200 @@
         <header>
             <img src="logo.png" height=80 width=80>
             <p align="center" style="font-size:30px;color:#FF0000"><i><b>Crave Nest</b></i></t></p><br>
-            <a href="tack1.html">Home</a>
-            <a href="#About">About</a>
-            <a href="cakes.html">Cakes</a>
-            <a href="snacks.html">Snacks</a>
-            <a href="Card.html">Card</a>
-            <a href="contact.html">contact</a>
+            <a href="index.html">Home</a>
+            <a href="#about">About</a>
+            <a href="#cakes">Cakes</a>
+            <a href="#Snacks">Snacks</a>
+            <a href="#PricingDetails""> Cart:(<span id="cartCount">0</span>)</a>
+            <a href="#contact">contact</a>
+            <button><a href="#PricingDetails" >Order now</a></button>
         </header>
-        <p align="center" style="font-size:50px;color:#6B3E35">Welcome to Crave Nest</p>
-        <img src="crave1.png" height="500" width="1400"><br><br>
-    <hr style="color:#6B3E35">
-        <p align="center" style="font-size:40px;color:#6B3E35"><i>About Crave Nest</i></p>
-       <p  style="font-size:30px;color:#6B3E35"> We bring together delicious cakes, tasty snacks and beautiful gift boxes to make every moment special.</p>
-        <ul style="font-size:30px;color:#6B3E35"><li>Our special products</li>
+        <img src="crave1.png" height="700" width="100%" >
+        <div class="features">
+            <p>&#128523 Delicious</p>
+            <p>|</p>
+            <p>&#127846 Fresh & Creamy</p>
+            <p>|</p>
+            <p>&#127850 Crunchy</p>
+        </div>           
+      <div style="  background-color:#FCE1DF;border-radius: 50px;" >
+       <p id="about" align="center" style="font-size:40px;color:#6B3E35;"><i>About Crave Nest &#x2661</i></p>
+       <p  style="font-size:30px;color:#6B3E35;padding-left:20px;"> We bring together delicious cakes, tasty snacks and beautiful gift boxes to make every moment special.</p>
+        <ul style="font-size:30px;color:#6B3E35;padding-left:20px;margin-left:100px;"><li>Our special products</li>
 <li>Freshly prepared treats</li>
-<li>Quality ingredients</li></ul>
+<li>Quality ingredients</li></ul></div>
 <hr style="color:#6B3E35"> 
 <p align="center" style="font-size:40px;color:#6B3E35">----<i>Explore Our Categories</i>----</p>
+<p style="font-size:30px;color:#6B3E35" id="cakes">Cakes </p>
+<div class="cake-container">
+
+    <div class="cake-card">
+        <img src="choco.png" alt="Chocolate Cake">
+        <h2>Chocolate Cake</h2>
+    </div>
+
+    <div class="cake-card">
+        <img src="vennela.png" alt="Vanilla Cake">
+        <h2>Vanilla Cake</h2>
+    </div>
+
+    <div class="cake-card">
+        <img src="strawberry.webp" alt="Strawberry Cake">
+        <h2>Strawberry Cake</h2>
+    </div>
+
+</div>
+<p style="font-size:30px;color:#6B3E35" id="Snacks">Snacks </p>
+<div class="cake-container">
+    <div class="cake-card">
+        <img src="cookies.jpg" alt="Chocolate Cake">
+        <h2>Cookies</h2>
+    </div>
+     <div class="cake-card">
+        <img src="cupcakes.jpg" alt="Chocolate Cake">
+        <h2>Cup cakes</h2>
+    </div>
+    <div class="cake-card">
+        <img src="currypuff.jpg" alt="Chocolate Cake">
+        <h2>Puffs</h2>
+    </div>
+</div>
+<p style="font-size:30px;color:#6B3E35" id="Snacks">Hamper Box </p>
+<div class="cake-container">
+    <div class="cake-card">
+        <img src="box1.jpg" alt="Chocolate Cake">
+        <h2>Festive Hampers</h2>
+    </div>
+    <div class="cake-card">
+        <img src="desert.jpg" alt="Desert box">
+        <h2>Desert Boxes</h2>
+    </div>
+    <div class="cake-card">
+        <img src="customized.webp" alt="Desert box">
+        <h2>Customized Boxes</h2>
+    </div>
+</div>
+<div style="  background-color:#FCE1DF;border-radius: 50px;">
+<h2 style="color:#4e291d; font-family:Georgia, 'Times New Roman', Times, serif;text-align: center;"  id="PricingDetails">Pricing Details</h2>
+     <table>
+        <tr>
+            <th>Select</th>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price (₹)</th>
+        </tr>
+
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Chocolate Cake</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">450</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Vanilla Cake</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">400</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Straberry Cake</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">400</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Cookies</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">30</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Cup Cake</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">80</td>
+        </tr>
+
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Puffs</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">35</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Festival Box</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">150</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Desert Box</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">100</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" class="select"></td>
+            <td>Customized Box</td>
+            <td><input type="number" class="qty" value="1" min="1"></td>
+            <td class="price">300</td>
+        </tr>
+    </table>
+    <p style="font-size:22px;color:#6B3E35;">
+    Total Amount: ₹<span id="totalAmount">0</span>
+    </p>
+    <button onclick="addToCard()" >Add To Card</button>
+    </div>
+<p style="font-size:30px;color:#6B3E35" >Find Us</p>
+<div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7639.355799710299!2d80.81927869191213!3d16.792693285986452!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3675e5f312c661%3A0xab7189f421622491!2sIIIT%20Nuzvid%20Campus%2C%20Nuzividu%2C%20Andhra%20Pradesh%20521202!5e0!3m2!1sen!2sin!4v1797181261468!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="contact">
+
+    <h1 id="contact">Contact Details ♡</h1>
+
+    <form id="contactForm">
+
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <span id="nameError"></span>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="text" id="email" placeholder="Enter your email">
+        <span id="emailError"></span>
+
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone" placeholder="Enter phone number">
+        <span id="phoneError"></span>
+
+        <br><br>
+
+        <label>Subject:</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+        <span id="subjectError"></span>
+
+        <br><br>
+
+        <label>Message:</label>
+        <textarea id="message" rows="5"
+        placeholder="Enter your message"></textarea>
+        <span id="messageError"></span>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+        <p id="result"></p>
+
+    </form>
+</div>
+<script src="contact.js"></script>
+<script src="fil.js"></script>
+
+<a href="#" id="topBtn" >↑ Top</a>
     </body>
 </html> 
