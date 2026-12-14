@@ -127,3 +127,21 @@ button{
 #topBtn:hover {
     color: #B76E79;
 }
+footer {
+    background-color: #FCE1DF;
+    padding: 20px;
+    text-align: center;
+    border-radius: 30px;
+    margin: 20px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #6B3E35;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #B76E79;
+}
