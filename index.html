@@ -1,7 +1,8 @@
-<!DOCTYPE.HTML>
+<!DOCTYPE.html>
 <html>
     <head>
         <link rel="stylesheet" href="file.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
         <style>
             body{
                 background-color: #FFF0E8;            }
@@ -52,12 +53,12 @@
     <body>
         <header>
             <img src="logo.png" height=80 width=80>
-            <p align="center" style="font-size:30px;color:#FF0000"><i><b>Crave Nest</b></i></t></p><br>
+            <p align="center" style="font-size:30px;color:#FF0000"><i><b>Crave Nest</b></i></p><br>
             <a href="index.html">Home</a>
             <a href="#about">About</a>
             <a href="#cakes">Cakes</a>
             <a href="#Snacks">Snacks</a>
-            <a href="#PricingDetails""> Cart:(<span id="cartCount">0</span>)</a>
+            <a href="#PricingDetails"> Cart:(<span id="cartCount">0</span>)</a>
             <a href="#contact">contact</a>
             <button><a href="#PricingDetails" >Order now</a></button>
         </header>
@@ -65,19 +66,19 @@
         <div class="features">
             <p>&#128523 Delicious</p>
             <p>|</p>
-            <p>&#127846 Fresh & Creamy</p>
+            <p><i class="fa-duotone fa-solid fa-cake-candles"></i> Fresh & Creamy</p>
             <p>|</p>
             <p>&#127850 Crunchy</p>
         </div>
         <audio controls class="music"><source src="aud.mpeg"></audio>           
       <div style="  background-color:#FCE1DF;border-radius: 50px;" >
-       <p id="about" align="center" style="font-size:40px;color:#6B3E35;"><i>About Crave Nest &#x2661</i></p>
+       <p id="about" align="center" style="font-size:40px;color:#6B3E35;"><i>About Crave Nest </i><i class="fa-solid fa-heart"></i></p>
        <p  style="font-size:30px;color:#6B3E35;padding-left:20px;"> We bring together delicious cakes, tasty snacks and beautiful gift boxes to make every moment special.</p>
         <ul style="font-size:30px;color:#6B3E35;padding-left:20px;margin-left:100px;"><li>Our special products</li>
 <li>Freshly prepared treats</li>
 <li>Quality ingredients</li></ul></div>
 <hr style="color:#6B3E35"> 
-<p align="center" style="font-size:40px;color:#6B3E35">----<i>Explore Our Categories</i>----</p>
+<p align="center" style="font-size:40px;color:#6B3E35">----<i>Explore Our Categories</i><i class="fa-jelly fa-regular fa-face-smile" style="color:#6B3E35;"></i>----</p>
 <p style="font-size:30px;color:#6B3E35" id="cakes">Cakes </p>
 <div class="cake-container">
 
@@ -255,9 +256,44 @@
 
     </form>
 </div>
+<div style="text-align:center; padding:20px;">
+
+    <h2>Explore Crave Nest</h2>
+
+    <button onclick="showAlert()">Alert</button>
+
+    <button onclick="showConfirm()">Confirm</button>
+
+    <button onclick="showPrompt()">Prompt</button>
+
+</div>
+
+<script>
+    function showAlert() {
+        alert("Welcome to Crave Nest!");
+    }
+
+    function showConfirm() {
+        let answer = confirm("Do you want to explore our treats?");
+
+        if (answer) {
+            alert("Enjoy exploring Crave Nest!");
+        }
+    }
+
+    function showPrompt() {
+        let name = prompt("Enter your name:");
+
+        if (name != null && name != "") {
+            alert("Welcome " + name);
+        }
+    }
+</script>
 <script src="contact.js"></script>
 <script src="fil.js"></script>
 <footer>
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-instagram" ></i>
 <a href="#" id="topBtn" >↑ Top</a></footer>
     </body>
 </html> 

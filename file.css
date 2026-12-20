@@ -129,8 +129,8 @@ button{
 }
 footer {
     background-color: #FCE1DF;
-    padding: 20px;
-    text-align: center;
+    padding: 25px;
+    text-align:center;
     border-radius: 30px;
     margin: 20px;
 }
@@ -140,8 +140,14 @@ footer a {
     color: #6B3E35;
     font-size: 20px;
     font-weight: bold;
+    margin-left:20px;
 }
 
 footer a:hover {
     color: #B76E79;
+}
+footer i {
+    color: #B76E79;
+    font-size: 30px;
+    margin: 10px;
 }
